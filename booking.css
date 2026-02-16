@@ -1,0 +1,16 @@
+/* NavBar-Style */
+.bar {
+    background-color: #982598;
+
+}
+
+/* logo-style */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #E491C9
+}
+
+.logo:hover {
+    color: #E491C9
+}

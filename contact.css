@@ -1,0 +1,49 @@
+.bar {
+    background-color: #982598;
+
+}
+
+/* logo-style */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #E491C9
+}
+
+.logo:hover {
+    color: #E491C9;
+}
+
+/* contact-icons */
+.icon {
+    color: #E491C9;
+}
+
+/* Border-line */
+.border-purple {
+  border-left: none;
+}
+
+
+
+
+/* Send-msg-Button */
+.cont_btn {
+    background-color: #982598;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.cont_btn:hover {
+    background-color: #E491C9;
+    color: black;
+    font-weight: bold;
+}
+/* Media-Query */
+@media (min-width: 992px) {
+  .border-purple {
+    border-left: 1px solid #E491C9;
+  }
+}
+

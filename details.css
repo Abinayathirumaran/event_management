@@ -1,0 +1,36 @@
+/* NavBar-Style */
+.bar {
+    background-color: #982598;
+
+}
+
+/* logo-style */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #E491C9
+}
+
+.logo:hover {
+    color: #E491C9
+}
+
+.hero_name {
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+    color: #E491C9;
+}
+.concert-img{
+    max-height: 480px;
+    object-fit: cover;
+    width: 100%;
+}
+.detail_card
+ {
+    border-radius: 15px;
+    border: 1px solid #E491C9;
+     box-shadow: 0 0 20px rgba(228, 145, 201, 0.6);
+}
+
+
+

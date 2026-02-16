@@ -1,0 +1,62 @@
+/* NavBar-Style */
+.bar {
+    background-color: #982598;
+
+}
+/* logo-style */
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #E491C9
+}
+
+.logo:hover {
+    color: #E491C9
+}
+/* Hero-Section-Style */
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/images/bannerone.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 90vh;
+}
+
+.hero_name {
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero_name span {
+    color: #E491C9;
+}
+
+/* .hero-section p {
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+} */
+
+/* Hero-Section-btn */
+.view_btn {
+    background-color: #982598;
+    border: none;
+
+    transition: 0.3s ease;
+}
+
+.view_btn:hover {
+    background-color: #cc00cc;
+    transition: 0.2s ease;
+}
+
+
+
+
+/* Media Query */
+
+@media (max-width:768px) {
+    .hero-section {
+        height: 100vh;
+        background-position: center;
+        background-size: cover;
+    }
+}
